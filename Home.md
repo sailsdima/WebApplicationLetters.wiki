@@ -40,5 +40,5 @@ Task:
 
 
 ![](https://pp.userapi.com/c639821/v639821084/360d8/i487Ome3Uho.jpg)
-![](https://pp.userapi.com/c639821/v639821084/360e1/Tn4PxnxXl3g.jpg)
+![](https://pp.userapi.com/c639821/v639821084/360f1/8itWwSa3apk.jpg)
 ![](https://pp.userapi.com/c639821/v639821084/360ea/sdmEdHr9E6c.jpg)
